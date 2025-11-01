@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\bin\Debug\net8.0\20.BreakandContinueStatement.exe
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\bin\Debug\net8.0\20.BreakandContinueStatement.deps.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\bin\Debug\net8.0\20.BreakandContinueStatement.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\bin\Debug\net8.0\20.BreakandContinueStatement.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\bin\Debug\net8.0\20.BreakandContinueStatement.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\20.BreakandContinueStatement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\20.BreakandContinueStatement.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\20.BreakandContinueStatement.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\20.BreakandContinueStatement.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\20.BreakandContinueStatement.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\20.BreakandContinueStatement.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\refint\20.BreakandContinueStatement.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\20.BreakandContinueStatement.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\20.BreakandContinueStatement.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\ref\20.BreakandContinueStatement.dll

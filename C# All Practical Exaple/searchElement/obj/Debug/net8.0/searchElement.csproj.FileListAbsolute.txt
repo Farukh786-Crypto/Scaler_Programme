@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\bin\Debug\net8.0\searchElement.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\bin\Debug\net8.0\searchElement.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\bin\Debug\net8.0\searchElement.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\bin\Debug\net8.0\searchElement.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\bin\Debug\net8.0\searchElement.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\obj\Debug\net8.0\searchElement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\obj\Debug\net8.0\searchElement.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\obj\Debug\net8.0\searchElement.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\obj\Debug\net8.0\searchElement.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\obj\Debug\net8.0\searchElement.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\obj\Debug\net8.0\searchElement.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\obj\Debug\net8.0\refint\searchElement.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\obj\Debug\net8.0\searchElement.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\obj\Debug\net8.0\searchElement.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\searchElement\obj\Debug\net8.0\ref\searchElement.dll

@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\bin\Debug\net8.0\2.09.SumOfDigitNo.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\bin\Debug\net8.0\2.09.SumOfDigitNo.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\bin\Debug\net8.0\2.09.SumOfDigitNo.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\bin\Debug\net8.0\2.09.SumOfDigitNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\bin\Debug\net8.0\2.09.SumOfDigitNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\2.09.SumOfDigitNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\2.09.SumOfDigitNo.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\2.09.SumOfDigitNo.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\2.09.SumOfDigitNo.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\2.09.SumOfDigitNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\refint\2.09.SumOfDigitNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\2.09.SumOfDigitNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\2.09.SumOfDigitNo.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\ref\2.09.SumOfDigitNo.dll

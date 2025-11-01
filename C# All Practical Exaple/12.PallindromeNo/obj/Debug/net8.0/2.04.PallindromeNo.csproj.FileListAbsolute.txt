@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\bin\Debug\net8.0\2.04.PallindromeNo.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\bin\Debug\net8.0\2.04.PallindromeNo.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\bin\Debug\net8.0\2.04.PallindromeNo.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\bin\Debug\net8.0\2.04.PallindromeNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\bin\Debug\net8.0\2.04.PallindromeNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\2.04.PallindromeNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\2.04.PallindromeNo.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\2.04.PallindromeNo.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\2.04.PallindromeNo.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\2.04.PallindromeNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\refint\2.04.PallindromeNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\2.04.PallindromeNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\2.04.PallindromeNo.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\ref\2.04.PallindromeNo.dll

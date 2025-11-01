@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\bin\Debug\net8.0\1.03.CopyElementArray.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\bin\Debug\net8.0\1.03.CopyElementArray.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\bin\Debug\net8.0\1.03.CopyElementArray.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\bin\Debug\net8.0\1.03.CopyElementArray.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\bin\Debug\net8.0\1.03.CopyElementArray.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\1.03.CopyElementArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\1.03.CopyElementArray.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\1.03.CopyElementArray.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\1.03.CopyElementArray.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\1.03.CopyElementArray.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\refint\1.03.CopyElementArray.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\1.03.CopyElementArray.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\1.03.CopyElementArray.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\ref\1.03.CopyElementArray.dll

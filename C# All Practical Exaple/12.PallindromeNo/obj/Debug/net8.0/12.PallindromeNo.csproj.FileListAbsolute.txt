@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\bin\Debug\net8.0\12.PallindromeNo.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\bin\Debug\net8.0\12.PallindromeNo.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\bin\Debug\net8.0\12.PallindromeNo.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\bin\Debug\net8.0\12.PallindromeNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\bin\Debug\net8.0\12.PallindromeNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\12.PallindromeNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\12.PallindromeNo.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\12.PallindromeNo.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\12.PallindromeNo.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\12.PallindromeNo.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\12.PallindromeNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\refint\12.PallindromeNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\12.PallindromeNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\12.PallindromeNo.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\12.PallindromeNo\obj\Debug\net8.0\ref\12.PallindromeNo.dll

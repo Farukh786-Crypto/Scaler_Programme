@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\bin\Debug\net8.0\06.TrimString.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\bin\Debug\net8.0\06.TrimString.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\bin\Debug\net8.0\06.TrimString.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\bin\Debug\net8.0\06.TrimString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\bin\Debug\net8.0\06.TrimString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\refint\06.TrimString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\ref\06.TrimString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\bin\Debug\net8.0\06.TrimString.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\bin\Debug\net8.0\06.TrimString.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\bin\Debug\net8.0\06.TrimString.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\bin\Debug\net8.0\06.TrimString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\bin\Debug\net8.0\06.TrimString.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\refint\06.TrimString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\06.TrimString.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.TrimString\obj\Debug\net8.0\ref\06.TrimString.dll

@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54E31FC8-03B1-4358-A7C7-CB5C2C6E8999}|01.ATMTransaction\\01.ATMTransaction.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\csharp-practical-example(imp)\\c# all practical exaple\\01.atmtransaction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54E31FC8-03B1-4358-A7C7-CB5C2C6E8999}|01.ATMTransaction\\01.ATMTransaction.csproj|solutionrelative:01.atmtransaction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42764E6F-5F83-4939-BB7A-09B1714ADB21}|01.FactorialNo\\01.FactorialNo.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\csharp-practical-example(imp)\\c# all practical exaple\\01.factorialno\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42764E6F-5F83-4939-BB7A-09B1714ADB21}|01.FactorialNo\\01.FactorialNo.csproj|solutionrelative:01.factorialno\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C64959C-60AA-488C-A0BA-74143ABC34B8}|01.QOne\\01.QOne.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\csharp-practical-example(imp)\\c# all practical exaple\\01.qone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C64959C-60AA-488C-A0BA-74143ABC34B8}|01.QOne\\01.QOne.csproj|solutionrelative:01.qone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F88271-3D69-4519-A09F-C7AAA7D8A922}|04.Quest4\\04.Quest4.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\csharp-practical-example(imp)\\c# all practical exaple\\04.quest4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81F88271-3D69-4519-A09F-C7AAA7D8A922}|04.Quest4\\04.Quest4.csproj|solutionrelative:04.quest4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F63B64-E1E8-4B7C-A843-E782A2148609}|05.QuestFive\\05.QuestFive.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\csharp-practical-example(imp)\\c# all practical exaple\\05.questfive\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F63B64-E1E8-4B7C-A843-E782A2148609}|05.QuestFive\\05.QuestFive.csproj|solutionrelative:05.questfive\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D20ED7C-AFE7-4903-B0B5-4DDC86A3E63E}|03.Quest3\\03.Quest3.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\csharp-practical-example(imp)\\c# all practical exaple\\03.quest3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D20ED7C-AFE7-4903-B0B5-4DDC86A3E63E}|03.Quest3\\03.Quest3.csproj|solutionrelative:03.quest3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8251E0-B6DC-405C-BA7D-DB43F0B03DF5}|02.Quest2\\02.Quest2.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\csharp-practical-example(imp)\\c# all practical exaple\\02.quest2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D8251E0-B6DC-405C-BA7D-DB43F0B03DF5}|02.Quest2\\02.Quest2.csproj|solutionrelative:02.quest2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C64959C-60AA-488C-A0BA-74143ABC34B8}|01.QOne\\01.QOne.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\csharp-practical-example(imp)\\c# all practical exaple\\01.qone\\01.qone.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8C64959C-60AA-488C-A0BA-74143ABC34B8}|01.QOne\\01.QOne.csproj|solutionrelative:01.qone\\01.qone.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\01.ATMTransaction\\Program.cs",
+              "RelativeDocumentMoniker": "01.ATMTransaction\\Program.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\01.ATMTransaction\\Program.cs",
+              "RelativeToolTip": "01.ATMTransaction\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:47:35.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\01.FactorialNo\\Program.cs",
+              "RelativeDocumentMoniker": "01.FactorialNo\\Program.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\01.FactorialNo\\Program.cs",
+              "RelativeToolTip": "01.FactorialNo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T11:05:16.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\04.Quest4\\Program.cs",
+              "RelativeDocumentMoniker": "04.Quest4\\Program.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\04.Quest4\\Program.cs",
+              "RelativeToolTip": "04.Quest4\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwB4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T06:50:50.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\05.QuestFive\\Program.cs",
+              "RelativeDocumentMoniker": "05.QuestFive\\Program.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\05.QuestFive\\Program.cs",
+              "RelativeToolTip": "05.QuestFive\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:09:38.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\03.Quest3\\Program.cs",
+              "RelativeDocumentMoniker": "03.Quest3\\Program.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\03.Quest3\\Program.cs",
+              "RelativeToolTip": "03.Quest3\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAIBJwA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:52:30.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\02.Quest2\\Program.cs",
+              "RelativeDocumentMoniker": "02.Quest2\\Program.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\02.Quest2\\Program.cs",
+              "RelativeToolTip": "02.Quest2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:52:26.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\01.QOne\\Program.cs",
+              "RelativeDocumentMoniker": "01.QOne\\Program.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\01.QOne\\Program.cs",
+              "RelativeToolTip": "01.QOne\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:52:17.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "01.QOne.csproj",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\01.QOne\\01.QOne.csproj",
+              "RelativeDocumentMoniker": "01.QOne\\01.QOne.csproj",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\CSharp-Practical-Example(imp)\\C# All Practical Exaple\\01.QOne\\01.QOne.csproj",
+              "RelativeToolTip": "01.QOne\\01.QOne.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-02T12:52:11.585Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

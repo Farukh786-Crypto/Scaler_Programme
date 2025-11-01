@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\bin\Debug\net8.0\01.GetLocalTime.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\bin\Debug\net8.0\01.GetLocalTime.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\bin\Debug\net8.0\01.GetLocalTime.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\bin\Debug\net8.0\01.GetLocalTime.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\bin\Debug\net8.0\01.GetLocalTime.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\refint\01.GetLocalTime.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\ref\01.GetLocalTime.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\bin\Debug\net8.0\01.GetLocalTime.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\bin\Debug\net8.0\01.GetLocalTime.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\bin\Debug\net8.0\01.GetLocalTime.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\bin\Debug\net8.0\01.GetLocalTime.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\bin\Debug\net8.0\01.GetLocalTime.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\refint\01.GetLocalTime.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\01.GetLocalTime.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.GetLocalTime\obj\Debug\net8.0\ref\01.GetLocalTime.dll

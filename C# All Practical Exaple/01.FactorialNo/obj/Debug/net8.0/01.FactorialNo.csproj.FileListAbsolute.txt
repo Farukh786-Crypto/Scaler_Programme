@@ -1,0 +1,44 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\refint\01.FactorialNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\ref\01.FactorialNo.dll
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.exe
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.deps.json
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.runtimeconfig.json
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.dll
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.pdb
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.AssemblyInfoInputs.cache
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.AssemblyInfo.cs
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.sourcelink.json
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.dll
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\refint\01.FactorialNo.dll
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.pdb
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.genruntimeconfig.cache
+D:\Development\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\ref\01.FactorialNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\bin\Debug\net8.0\01.FactorialNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\refint\01.FactorialNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\01.FactorialNo.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.FactorialNo\obj\Debug\net8.0\ref\01.FactorialNo.dll

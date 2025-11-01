@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\bin\Debug\net8.0\02.DisplayDateFormat.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\bin\Debug\net8.0\02.DisplayDateFormat.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\bin\Debug\net8.0\02.DisplayDateFormat.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\bin\Debug\net8.0\02.DisplayDateFormat.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\bin\Debug\net8.0\02.DisplayDateFormat.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\obj\Debug\net8.0\02.DisplayDateFormat.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\obj\Debug\net8.0\02.DisplayDateFormat.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\obj\Debug\net8.0\02.DisplayDateFormat.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\obj\Debug\net8.0\02.DisplayDateFormat.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\obj\Debug\net8.0\02.DisplayDateFormat.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\obj\Debug\net8.0\refint\02.DisplayDateFormat.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\obj\Debug\net8.0\02.DisplayDateFormat.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\obj\Debug\net8.0\02.DisplayDateFormat.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.DisplayDateFormat\obj\Debug\net8.0\ref\02.DisplayDateFormat.dll

@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\bin\Debug\net8.0\08.ToUpperString.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\bin\Debug\net8.0\08.ToUpperString.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\bin\Debug\net8.0\08.ToUpperString.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\bin\Debug\net8.0\08.ToUpperString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\bin\Debug\net8.0\08.ToUpperString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\refint\08.ToUpperString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\ref\08.ToUpperString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\bin\Debug\net8.0\08.ToUpperString.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\bin\Debug\net8.0\08.ToUpperString.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\bin\Debug\net8.0\08.ToUpperString.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\bin\Debug\net8.0\08.ToUpperString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\bin\Debug\net8.0\08.ToUpperString.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\refint\08.ToUpperString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\08.ToUpperString.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.ToUpperString\obj\Debug\net8.0\ref\08.ToUpperString.dll

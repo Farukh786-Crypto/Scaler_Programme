@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\bin\Debug\net8.0\2.16.MultiplicationTable.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\bin\Debug\net8.0\2.16.MultiplicationTable.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\bin\Debug\net8.0\2.16.MultiplicationTable.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\bin\Debug\net8.0\2.16.MultiplicationTable.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\bin\Debug\net8.0\2.16.MultiplicationTable.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\obj\Debug\net8.0\2.16.MultiplicationTable.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\obj\Debug\net8.0\2.16.MultiplicationTable.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\obj\Debug\net8.0\2.16.MultiplicationTable.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\obj\Debug\net8.0\2.16.MultiplicationTable.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\obj\Debug\net8.0\2.16.MultiplicationTable.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\obj\Debug\net8.0\refint\2.16.MultiplicationTable.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\obj\Debug\net8.0\2.16.MultiplicationTable.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\obj\Debug\net8.0\2.16.MultiplicationTable.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.MultiplicationTable\obj\Debug\net8.0\ref\2.16.MultiplicationTable.dll

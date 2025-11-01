@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\bin\Debug\net8.0\5.SwapTwoNo.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\bin\Debug\net8.0\5.SwapTwoNo.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\bin\Debug\net8.0\5.SwapTwoNo.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\bin\Debug\net8.0\5.SwapTwoNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\bin\Debug\net8.0\5.SwapTwoNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\5.SwapTwoNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\5.SwapTwoNo.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\5.SwapTwoNo.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\5.SwapTwoNo.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\5.SwapTwoNo.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\5.SwapTwoNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\refint\5.SwapTwoNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\5.SwapTwoNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\5.SwapTwoNo.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\ref\5.SwapTwoNo.dll

@@ -1,0 +1,59 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\refint\04.PrimeNoLoopin between.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\ref\04.PrimeNoLoopin between.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.exe
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.deps.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\refint\04.PrimeNoLoopin between.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\ref\04.PrimeNoLoopin between.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\refint\04.PrimeNoLoopin between.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\ref\04.PrimeNoLoopin between.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\bin\Debug\net8.0\04.PrimeNoLoopin between.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\refint\04.PrimeNoLoopin between.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\04.PrimeNoLoopin between.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.PrimeNoLoopin between\obj\Debug\net8.0\ref\04.PrimeNoLoopin between.dll

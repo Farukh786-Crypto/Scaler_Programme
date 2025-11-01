@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\bin\Debug\net8.0\11.ReverseNo.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\bin\Debug\net8.0\11.ReverseNo.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\bin\Debug\net8.0\11.ReverseNo.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\bin\Debug\net8.0\11.ReverseNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\bin\Debug\net8.0\11.ReverseNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\11.ReverseNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\11.ReverseNo.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\11.ReverseNo.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\11.ReverseNo.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\11.ReverseNo.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\11.ReverseNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\refint\11.ReverseNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\11.ReverseNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\11.ReverseNo.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\ref\11.ReverseNo.dll

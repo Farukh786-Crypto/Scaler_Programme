@@ -1,0 +1,30 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\bin\Debug\net8.0\01.LengthOfString.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\bin\Debug\net8.0\01.LengthOfString.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\bin\Debug\net8.0\01.LengthOfString.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\bin\Debug\net8.0\01.LengthOfString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\bin\Debug\net8.0\01.LengthOfString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\refint\01.LengthOfString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\ref\01.LengthOfString.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\bin\Debug\net8.0\01.LengthOfString.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\bin\Debug\net8.0\01.LengthOfString.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\bin\Debug\net8.0\01.LengthOfString.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\bin\Debug\net8.0\01.LengthOfString.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\bin\Debug\net8.0\01.LengthOfString.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\refint\01.LengthOfString.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\01.LengthOfString.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.LengthOfString\obj\Debug\net8.0\ref\01.LengthOfString.dll

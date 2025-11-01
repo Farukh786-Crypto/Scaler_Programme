@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\bin\Debug\net8.0\18.CheckConditionLowercase.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\bin\Debug\net8.0\18.CheckConditionLowercase.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\bin\Debug\net8.0\18.CheckConditionLowercase.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\bin\Debug\net8.0\18.CheckConditionLowercase.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\bin\Debug\net8.0\18.CheckConditionLowercase.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\obj\Debug\net8.0\18.CheckConditionLowercase.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\obj\Debug\net8.0\18.CheckConditionLowercase.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\obj\Debug\net8.0\18.CheckConditionLowercase.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\obj\Debug\net8.0\18.CheckConditionLowercase.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\obj\Debug\net8.0\18.CheckConditionLowercase.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\obj\Debug\net8.0\18.CheckConditionLowercase.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\obj\Debug\net8.0\refint\18.CheckConditionLowercase.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\obj\Debug\net8.0\18.CheckConditionLowercase.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\obj\Debug\net8.0\18.CheckConditionLowercase.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\18.CheckConditionLowercase\obj\Debug\net8.0\ref\18.CheckConditionLowercase.dll

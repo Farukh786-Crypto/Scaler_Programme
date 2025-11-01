@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\bin\Debug\net8.0\14.2DArrayExample.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\bin\Debug\net8.0\14.2DArrayExample.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\bin\Debug\net8.0\14.2DArrayExample.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\bin\Debug\net8.0\14.2DArrayExample.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\bin\Debug\net8.0\14.2DArrayExample.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\obj\Debug\net8.0\14.2DArrayExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\obj\Debug\net8.0\14.2DArrayExample.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\obj\Debug\net8.0\14.2DArrayExample.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\obj\Debug\net8.0\14.2DArrayExample.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\obj\Debug\net8.0\14.2DArrayExample.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\obj\Debug\net8.0\14.2DArrayExample.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\obj\Debug\net8.0\refint\14.2DArrayExample.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\obj\Debug\net8.0\14.2DArrayExample.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\obj\Debug\net8.0\14.2DArrayExample.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\14.2DArrayExample\obj\Debug\net8.0\ref\14.2DArrayExample.dll

@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\bin\Debug\net8.0\06.insertElementInPosition.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\bin\Debug\net8.0\06.insertElementInPosition.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\bin\Debug\net8.0\06.insertElementInPosition.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\bin\Debug\net8.0\06.insertElementInPosition.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\bin\Debug\net8.0\06.insertElementInPosition.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\obj\Debug\net8.0\06.insertElementInPosition.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\obj\Debug\net8.0\06.insertElementInPosition.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\obj\Debug\net8.0\06.insertElementInPosition.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\obj\Debug\net8.0\06.insertElementInPosition.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\obj\Debug\net8.0\06.insertElementInPosition.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\obj\Debug\net8.0\06.insertElementInPosition.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\obj\Debug\net8.0\refint\06.insertElementInPosition.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\obj\Debug\net8.0\06.insertElementInPosition.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\obj\Debug\net8.0\06.insertElementInPosition.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.insertElementInPosition\obj\Debug\net8.0\ref\06.insertElementInPosition.dll

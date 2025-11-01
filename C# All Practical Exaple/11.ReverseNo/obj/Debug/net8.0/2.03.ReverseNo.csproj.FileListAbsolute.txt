@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\bin\Debug\net8.0\2.03.ReverseNo.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\bin\Debug\net8.0\2.03.ReverseNo.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\bin\Debug\net8.0\2.03.ReverseNo.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\bin\Debug\net8.0\2.03.ReverseNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\bin\Debug\net8.0\2.03.ReverseNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\2.03.ReverseNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\2.03.ReverseNo.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\2.03.ReverseNo.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\2.03.ReverseNo.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\2.03.ReverseNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\refint\2.03.ReverseNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\2.03.ReverseNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\2.03.ReverseNo.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.ReverseNo\obj\Debug\net8.0\ref\2.03.ReverseNo.dll

@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\bin\Debug\net8.0\2.02.OddNumberRange.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\bin\Debug\net8.0\2.02.OddNumberRange.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\bin\Debug\net8.0\2.02.OddNumberRange.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\bin\Debug\net8.0\2.02.OddNumberRange.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\bin\Debug\net8.0\2.02.OddNumberRange.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.02.OddNumberRange.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.02.OddNumberRange.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.02.OddNumberRange.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.02.OddNumberRange.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.02.OddNumberRange.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\refint\2.02.OddNumberRange.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.02.OddNumberRange.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.02.OddNumberRange.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\ref\2.02.OddNumberRange.dll

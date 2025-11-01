@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\bin\Debug\net8.0\2.11.SwapTwoNo.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\bin\Debug\net8.0\2.11.SwapTwoNo.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\bin\Debug\net8.0\2.11.SwapTwoNo.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\bin\Debug\net8.0\2.11.SwapTwoNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\bin\Debug\net8.0\2.11.SwapTwoNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\2.11.SwapTwoNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\2.11.SwapTwoNo.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\2.11.SwapTwoNo.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\2.11.SwapTwoNo.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\2.11.SwapTwoNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\refint\2.11.SwapTwoNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\2.11.SwapTwoNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\2.11.SwapTwoNo.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\5.SwapTwoNo\obj\Debug\net8.0\ref\2.11.SwapTwoNo.dll

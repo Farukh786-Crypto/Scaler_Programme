@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\bin\Debug\net8.0\2.20.BreakandContinueStatement.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\bin\Debug\net8.0\2.20.BreakandContinueStatement.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\bin\Debug\net8.0\2.20.BreakandContinueStatement.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\bin\Debug\net8.0\2.20.BreakandContinueStatement.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\bin\Debug\net8.0\2.20.BreakandContinueStatement.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\2.20.BreakandContinueStatement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\2.20.BreakandContinueStatement.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\2.20.BreakandContinueStatement.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\2.20.BreakandContinueStatement.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\2.20.BreakandContinueStatement.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\refint\2.20.BreakandContinueStatement.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\2.20.BreakandContinueStatement.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\2.20.BreakandContinueStatement.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\20.BreakandContinueStatement\obj\Debug\net8.0\ref\2.20.BreakandContinueStatement.dll

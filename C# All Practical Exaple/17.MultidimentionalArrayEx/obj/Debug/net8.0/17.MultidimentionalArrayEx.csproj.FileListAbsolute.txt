@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\bin\Debug\net8.0\17.MultidimentionalArrayEx.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\bin\Debug\net8.0\17.MultidimentionalArrayEx.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\bin\Debug\net8.0\17.MultidimentionalArrayEx.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\bin\Debug\net8.0\17.MultidimentionalArrayEx.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\bin\Debug\net8.0\17.MultidimentionalArrayEx.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\obj\Debug\net8.0\17.MultidimentionalArrayEx.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\obj\Debug\net8.0\17.MultidimentionalArrayEx.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\obj\Debug\net8.0\17.MultidimentionalArrayEx.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\obj\Debug\net8.0\17.MultidimentionalArrayEx.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\obj\Debug\net8.0\17.MultidimentionalArrayEx.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\obj\Debug\net8.0\17.MultidimentionalArrayEx.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\obj\Debug\net8.0\refint\17.MultidimentionalArrayEx.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\obj\Debug\net8.0\17.MultidimentionalArrayEx.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\obj\Debug\net8.0\17.MultidimentionalArrayEx.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MultidimentionalArrayEx\obj\Debug\net8.0\ref\17.MultidimentionalArrayEx.dll

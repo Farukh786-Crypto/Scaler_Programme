@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\bin\Debug\net8.0\18.substractionofArray.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\bin\Debug\net8.0\18.substractionofArray.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\bin\Debug\net8.0\18.substractionofArray.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\bin\Debug\net8.0\18.substractionofArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\bin\Debug\net8.0\18.substractionofArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\obj\Debug\net8.0\18.substractionofArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\obj\Debug\net8.0\18.substractionofArray.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\obj\Debug\net8.0\18.substractionofArray.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\obj\Debug\net8.0\18.substractionofArray.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\obj\Debug\net8.0\18.substractionofArray.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\obj\Debug\net8.0\18.substractionofArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\obj\Debug\net8.0\refint\18.substractionofArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\obj\Debug\net8.0\18.substractionofArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\obj\Debug\net8.0\18.substractionofArray.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\18.substractionofArray\obj\Debug\net8.0\ref\18.substractionofArray.dll

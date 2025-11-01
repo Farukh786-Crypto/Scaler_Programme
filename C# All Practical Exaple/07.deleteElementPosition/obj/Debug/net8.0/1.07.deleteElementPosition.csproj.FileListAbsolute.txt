@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\bin\Debug\net8.0\1.07.deleteElementPosition.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\bin\Debug\net8.0\1.07.deleteElementPosition.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\bin\Debug\net8.0\1.07.deleteElementPosition.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\bin\Debug\net8.0\1.07.deleteElementPosition.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\bin\Debug\net8.0\1.07.deleteElementPosition.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\obj\Debug\net8.0\1.07.deleteElementPosition.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\obj\Debug\net8.0\1.07.deleteElementPosition.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\obj\Debug\net8.0\1.07.deleteElementPosition.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\obj\Debug\net8.0\1.07.deleteElementPosition.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\obj\Debug\net8.0\1.07.deleteElementPosition.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\obj\Debug\net8.0\refint\1.07.deleteElementPosition.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\obj\Debug\net8.0\1.07.deleteElementPosition.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\obj\Debug\net8.0\1.07.deleteElementPosition.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.deleteElementPosition\obj\Debug\net8.0\ref\1.07.deleteElementPosition.dll

@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\bin\Debug\net8.0\1.01.ReverseArray.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\bin\Debug\net8.0\1.01.ReverseArray.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\bin\Debug\net8.0\1.01.ReverseArray.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\bin\Debug\net8.0\1.01.ReverseArray.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\bin\Debug\net8.0\1.01.ReverseArray.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\1.01.ReverseArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\1.01.ReverseArray.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\1.01.ReverseArray.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\1.01.ReverseArray.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\1.01.ReverseArray.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\refint\1.01.ReverseArray.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\1.01.ReverseArray.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\1.01.ReverseArray.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\ref\1.01.ReverseArray.dll

@@ -1,0 +1,30 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\bin\Debug\net8.0\04.secondLargestElement.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\bin\Debug\net8.0\04.secondLargestElement.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\bin\Debug\net8.0\04.secondLargestElement.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\bin\Debug\net8.0\04.secondLargestElement.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\bin\Debug\net8.0\04.secondLargestElement.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\refint\04.secondLargestElement.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\ref\04.secondLargestElement.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\bin\Debug\net8.0\04.secondLargestElement.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\bin\Debug\net8.0\04.secondLargestElement.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\bin\Debug\net8.0\04.secondLargestElement.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\bin\Debug\net8.0\04.secondLargestElement.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\bin\Debug\net8.0\04.secondLargestElement.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\refint\04.secondLargestElement.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\04.secondLargestElement.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.secondLargestElement\obj\Debug\net8.0\ref\04.secondLargestElement.dll

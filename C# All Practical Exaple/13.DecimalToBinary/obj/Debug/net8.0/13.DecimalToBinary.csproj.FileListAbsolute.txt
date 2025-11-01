@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\bin\Debug\net8.0\13.DecimalToBinary.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\bin\Debug\net8.0\13.DecimalToBinary.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\bin\Debug\net8.0\13.DecimalToBinary.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\bin\Debug\net8.0\13.DecimalToBinary.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\bin\Debug\net8.0\13.DecimalToBinary.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\obj\Debug\net8.0\13.DecimalToBinary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\obj\Debug\net8.0\13.DecimalToBinary.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\obj\Debug\net8.0\13.DecimalToBinary.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\obj\Debug\net8.0\13.DecimalToBinary.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\obj\Debug\net8.0\13.DecimalToBinary.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\obj\Debug\net8.0\13.DecimalToBinary.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\obj\Debug\net8.0\refint\13.DecimalToBinary.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\obj\Debug\net8.0\13.DecimalToBinary.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\obj\Debug\net8.0\13.DecimalToBinary.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\13.DecimalToBinary\obj\Debug\net8.0\ref\13.DecimalToBinary.dll

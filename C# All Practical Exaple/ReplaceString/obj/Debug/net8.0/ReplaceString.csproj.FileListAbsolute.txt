@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\bin\Debug\net8.0\ReplaceString.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\bin\Debug\net8.0\ReplaceString.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\bin\Debug\net8.0\ReplaceString.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\bin\Debug\net8.0\ReplaceString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\bin\Debug\net8.0\ReplaceString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\obj\Debug\net8.0\ReplaceString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\obj\Debug\net8.0\ReplaceString.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\obj\Debug\net8.0\ReplaceString.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\obj\Debug\net8.0\ReplaceString.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\obj\Debug\net8.0\ReplaceString.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\obj\Debug\net8.0\ReplaceString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\obj\Debug\net8.0\refint\ReplaceString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\obj\Debug\net8.0\ReplaceString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\obj\Debug\net8.0\ReplaceString.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\ReplaceString\obj\Debug\net8.0\ref\ReplaceString.dll

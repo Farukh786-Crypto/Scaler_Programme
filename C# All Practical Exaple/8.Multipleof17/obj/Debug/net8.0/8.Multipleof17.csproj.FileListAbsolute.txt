@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\bin\Debug\net8.0\8.Multipleof17.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\bin\Debug\net8.0\8.Multipleof17.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\bin\Debug\net8.0\8.Multipleof17.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\bin\Debug\net8.0\8.Multipleof17.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\bin\Debug\net8.0\8.Multipleof17.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\obj\Debug\net8.0\8.Multipleof17.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\obj\Debug\net8.0\8.Multipleof17.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\obj\Debug\net8.0\8.Multipleof17.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\obj\Debug\net8.0\8.Multipleof17.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\obj\Debug\net8.0\8.Multipleof17.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\obj\Debug\net8.0\8.Multipleof17.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\obj\Debug\net8.0\refint\8.Multipleof17.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\obj\Debug\net8.0\8.Multipleof17.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\obj\Debug\net8.0\8.Multipleof17.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\8.Multipleof17\obj\Debug\net8.0\ref\8.Multipleof17.dll

@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\bin\Debug\net8.0\3.CopyElementArray.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\bin\Debug\net8.0\3.CopyElementArray.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\bin\Debug\net8.0\3.CopyElementArray.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\bin\Debug\net8.0\3.CopyElementArray.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\bin\Debug\net8.0\3.CopyElementArray.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\3.CopyElementArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\3.CopyElementArray.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\3.CopyElementArray.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\3.CopyElementArray.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\3.CopyElementArray.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\3.CopyElementArray.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\refint\3.CopyElementArray.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\3.CopyElementArray.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\3.CopyElementArray.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.CopyElementArray\obj\Debug\net8.0\ref\3.CopyElementArray.dll

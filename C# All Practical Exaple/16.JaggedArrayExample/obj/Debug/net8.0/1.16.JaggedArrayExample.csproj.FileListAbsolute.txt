@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\bin\Debug\net8.0\1.16.JaggedArrayExample.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\bin\Debug\net8.0\1.16.JaggedArrayExample.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\bin\Debug\net8.0\1.16.JaggedArrayExample.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\bin\Debug\net8.0\1.16.JaggedArrayExample.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\bin\Debug\net8.0\1.16.JaggedArrayExample.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\obj\Debug\net8.0\1.16.JaggedArrayExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\obj\Debug\net8.0\1.16.JaggedArrayExample.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\obj\Debug\net8.0\1.16.JaggedArrayExample.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\obj\Debug\net8.0\1.16.JaggedArrayExample.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\obj\Debug\net8.0\1.16.JaggedArrayExample.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\obj\Debug\net8.0\refint\1.16.JaggedArrayExample.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\obj\Debug\net8.0\1.16.JaggedArrayExample.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\obj\Debug\net8.0\1.16.JaggedArrayExample.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\16.JaggedArrayExample\obj\Debug\net8.0\ref\1.16.JaggedArrayExample.dll

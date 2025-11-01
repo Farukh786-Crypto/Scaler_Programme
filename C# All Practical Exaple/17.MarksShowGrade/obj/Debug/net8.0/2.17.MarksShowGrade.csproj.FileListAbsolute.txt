@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\bin\Debug\net8.0\2.17.MarksShowGrade.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\bin\Debug\net8.0\2.17.MarksShowGrade.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\bin\Debug\net8.0\2.17.MarksShowGrade.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\bin\Debug\net8.0\2.17.MarksShowGrade.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\bin\Debug\net8.0\2.17.MarksShowGrade.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\2.17.MarksShowGrade.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\2.17.MarksShowGrade.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\2.17.MarksShowGrade.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\2.17.MarksShowGrade.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\2.17.MarksShowGrade.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\refint\2.17.MarksShowGrade.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\2.17.MarksShowGrade.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\2.17.MarksShowGrade.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\ref\2.17.MarksShowGrade.dll

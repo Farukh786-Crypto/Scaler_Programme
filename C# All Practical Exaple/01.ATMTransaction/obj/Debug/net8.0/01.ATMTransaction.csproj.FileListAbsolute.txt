@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\obj\Debug\net8.0\01.ATMTransaction.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\obj\Debug\net8.0\01.ATMTransaction.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\obj\Debug\net8.0\01.ATMTransaction.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\obj\Debug\net8.0\01.ATMTransaction.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\bin\Debug\net8.0\01.ATMTransaction.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\bin\Debug\net8.0\01.ATMTransaction.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\bin\Debug\net8.0\01.ATMTransaction.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\bin\Debug\net8.0\01.ATMTransaction.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\bin\Debug\net8.0\01.ATMTransaction.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\obj\Debug\net8.0\01.ATMTransaction.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\obj\Debug\net8.0\refint\01.ATMTransaction.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\obj\Debug\net8.0\01.ATMTransaction.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\obj\Debug\net8.0\01.ATMTransaction.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ATMTransaction\obj\Debug\net8.0\ref\01.ATMTransaction.dll

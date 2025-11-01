@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\bin\Debug\net8.0\09.FindOccurencesIndexArray.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\bin\Debug\net8.0\09.FindOccurencesIndexArray.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\bin\Debug\net8.0\09.FindOccurencesIndexArray.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\bin\Debug\net8.0\09.FindOccurencesIndexArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\bin\Debug\net8.0\09.FindOccurencesIndexArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\obj\Debug\net8.0\09.FindOccurencesIndexArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\obj\Debug\net8.0\09.FindOccurencesIndexArray.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\obj\Debug\net8.0\09.FindOccurencesIndexArray.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\obj\Debug\net8.0\09.FindOccurencesIndexArray.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\obj\Debug\net8.0\09.FindOccurencesIndexArray.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\obj\Debug\net8.0\09.FindOccurencesIndexArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\obj\Debug\net8.0\refint\09.FindOccurencesIndexArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\obj\Debug\net8.0\09.FindOccurencesIndexArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\obj\Debug\net8.0\09.FindOccurencesIndexArray.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.FindOccurencesIndexArray\obj\Debug\net8.0\ref\09.FindOccurencesIndexArray.dll

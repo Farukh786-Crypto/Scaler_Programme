@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\bin\Debug\net8.0\05.ConvertDaysintoYear.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\bin\Debug\net8.0\05.ConvertDaysintoYear.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\bin\Debug\net8.0\05.ConvertDaysintoYear.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\bin\Debug\net8.0\05.ConvertDaysintoYear.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\bin\Debug\net8.0\05.ConvertDaysintoYear.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\obj\Debug\net8.0\05.ConvertDaysintoYear.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\obj\Debug\net8.0\05.ConvertDaysintoYear.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\obj\Debug\net8.0\05.ConvertDaysintoYear.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\obj\Debug\net8.0\05.ConvertDaysintoYear.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\obj\Debug\net8.0\05.ConvertDaysintoYear.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\obj\Debug\net8.0\refint\05.ConvertDaysintoYear.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\obj\Debug\net8.0\05.ConvertDaysintoYear.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\obj\Debug\net8.0\05.ConvertDaysintoYear.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ConvertDaysintoYear\obj\Debug\net8.0\ref\05.ConvertDaysintoYear.dll

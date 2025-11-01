@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\bin\Debug\net8.0\3.NoPositiveOrNegative.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\bin\Debug\net8.0\3.NoPositiveOrNegative.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\bin\Debug\net8.0\3.NoPositiveOrNegative.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\bin\Debug\net8.0\3.NoPositiveOrNegative.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\bin\Debug\net8.0\3.NoPositiveOrNegative.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\obj\Debug\net8.0\3.NoPositiveOrNegative.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\obj\Debug\net8.0\3.NoPositiveOrNegative.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\obj\Debug\net8.0\3.NoPositiveOrNegative.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\obj\Debug\net8.0\3.NoPositiveOrNegative.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\obj\Debug\net8.0\3.NoPositiveOrNegative.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\obj\Debug\net8.0\3.NoPositiveOrNegative.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\obj\Debug\net8.0\refint\3.NoPositiveOrNegative.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\obj\Debug\net8.0\3.NoPositiveOrNegative.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\obj\Debug\net8.0\3.NoPositiveOrNegative.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\3.NoPositiveOrNegative\obj\Debug\net8.0\ref\3.NoPositiveOrNegative.dll

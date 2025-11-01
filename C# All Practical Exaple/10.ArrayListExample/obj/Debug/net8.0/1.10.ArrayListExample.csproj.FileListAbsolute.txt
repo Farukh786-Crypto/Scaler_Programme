@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\bin\Debug\net8.0\1.10.ArrayListExample.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\bin\Debug\net8.0\1.10.ArrayListExample.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\bin\Debug\net8.0\1.10.ArrayListExample.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\bin\Debug\net8.0\1.10.ArrayListExample.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\bin\Debug\net8.0\1.10.ArrayListExample.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\obj\Debug\net8.0\1.10.ArrayListExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\obj\Debug\net8.0\1.10.ArrayListExample.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\obj\Debug\net8.0\1.10.ArrayListExample.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\obj\Debug\net8.0\1.10.ArrayListExample.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\obj\Debug\net8.0\1.10.ArrayListExample.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\obj\Debug\net8.0\refint\1.10.ArrayListExample.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\obj\Debug\net8.0\1.10.ArrayListExample.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\obj\Debug\net8.0\1.10.ArrayListExample.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.ArrayListExample\obj\Debug\net8.0\ref\1.10.ArrayListExample.dll

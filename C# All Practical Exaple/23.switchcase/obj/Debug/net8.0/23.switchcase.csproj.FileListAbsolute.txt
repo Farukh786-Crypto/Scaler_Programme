@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\bin\Debug\net8.0\23.switchcase.exe
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\bin\Debug\net8.0\23.switchcase.deps.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\bin\Debug\net8.0\23.switchcase.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\bin\Debug\net8.0\23.switchcase.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\bin\Debug\net8.0\23.switchcase.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\obj\Debug\net8.0\23.switchcase.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\obj\Debug\net8.0\23.switchcase.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\obj\Debug\net8.0\23.switchcase.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\obj\Debug\net8.0\23.switchcase.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\obj\Debug\net8.0\23.switchcase.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\obj\Debug\net8.0\23.switchcase.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\obj\Debug\net8.0\refint\23.switchcase.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\obj\Debug\net8.0\23.switchcase.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\obj\Debug\net8.0\23.switchcase.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\23.switchcase\obj\Debug\net8.0\ref\23.switchcase.dll

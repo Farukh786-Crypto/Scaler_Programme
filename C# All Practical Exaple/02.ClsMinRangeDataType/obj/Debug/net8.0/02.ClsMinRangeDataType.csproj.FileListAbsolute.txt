@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\bin\Debug\net8.0\02.ClsMinRangeDataType.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\bin\Debug\net8.0\02.ClsMinRangeDataType.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\bin\Debug\net8.0\02.ClsMinRangeDataType.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\bin\Debug\net8.0\02.ClsMinRangeDataType.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\bin\Debug\net8.0\02.ClsMinRangeDataType.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\refint\02.ClsMinRangeDataType.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\ref\02.ClsMinRangeDataType.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\bin\Debug\net8.0\02.ClsMinRangeDataType.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\bin\Debug\net8.0\02.ClsMinRangeDataType.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\bin\Debug\net8.0\02.ClsMinRangeDataType.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\bin\Debug\net8.0\02.ClsMinRangeDataType.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\bin\Debug\net8.0\02.ClsMinRangeDataType.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\refint\02.ClsMinRangeDataType.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\02.ClsMinRangeDataType.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ClsMinRangeDataType\obj\Debug\net8.0\ref\02.ClsMinRangeDataType.dll

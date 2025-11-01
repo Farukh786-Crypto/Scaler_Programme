@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\bin\Debug\net8.0\04.clsBoxing.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\bin\Debug\net8.0\04.clsBoxing.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\bin\Debug\net8.0\04.clsBoxing.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\bin\Debug\net8.0\04.clsBoxing.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\bin\Debug\net8.0\04.clsBoxing.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\refint\04.clsBoxing.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\ref\04.clsBoxing.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\bin\Debug\net8.0\04.clsBoxing.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\bin\Debug\net8.0\04.clsBoxing.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\bin\Debug\net8.0\04.clsBoxing.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\bin\Debug\net8.0\04.clsBoxing.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\bin\Debug\net8.0\04.clsBoxing.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\refint\04.clsBoxing.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\04.clsBoxing.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.clsBoxing\obj\Debug\net8.0\ref\04.clsBoxing.dll

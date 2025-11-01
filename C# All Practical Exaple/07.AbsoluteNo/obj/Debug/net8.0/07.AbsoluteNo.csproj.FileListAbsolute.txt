@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\bin\Debug\net8.0\07.AbsoluteNo.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\bin\Debug\net8.0\07.AbsoluteNo.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\bin\Debug\net8.0\07.AbsoluteNo.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\bin\Debug\net8.0\07.AbsoluteNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\bin\Debug\net8.0\07.AbsoluteNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\refint\07.AbsoluteNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\ref\07.AbsoluteNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\bin\Debug\net8.0\07.AbsoluteNo.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\bin\Debug\net8.0\07.AbsoluteNo.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\bin\Debug\net8.0\07.AbsoluteNo.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\bin\Debug\net8.0\07.AbsoluteNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\bin\Debug\net8.0\07.AbsoluteNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\refint\07.AbsoluteNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\07.AbsoluteNo.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\07.AbsoluteNo\obj\Debug\net8.0\ref\07.AbsoluteNo.dll

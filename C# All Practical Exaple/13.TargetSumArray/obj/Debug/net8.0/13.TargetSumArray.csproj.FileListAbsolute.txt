@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\bin\Debug\net8.0\13.TargetSumArray.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\bin\Debug\net8.0\13.TargetSumArray.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\bin\Debug\net8.0\13.TargetSumArray.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\bin\Debug\net8.0\13.TargetSumArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\bin\Debug\net8.0\13.TargetSumArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\obj\Debug\net8.0\13.TargetSumArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\obj\Debug\net8.0\13.TargetSumArray.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\obj\Debug\net8.0\13.TargetSumArray.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\obj\Debug\net8.0\13.TargetSumArray.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\obj\Debug\net8.0\13.TargetSumArray.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\obj\Debug\net8.0\13.TargetSumArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\obj\Debug\net8.0\refint\13.TargetSumArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\obj\Debug\net8.0\13.TargetSumArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\obj\Debug\net8.0\13.TargetSumArray.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\13.TargetSumArray\obj\Debug\net8.0\ref\13.TargetSumArray.dll

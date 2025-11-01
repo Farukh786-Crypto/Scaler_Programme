@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\bin\Debug\net8.0\09.SquareRootNo.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\bin\Debug\net8.0\09.SquareRootNo.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\bin\Debug\net8.0\09.SquareRootNo.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\bin\Debug\net8.0\09.SquareRootNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\bin\Debug\net8.0\09.SquareRootNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\refint\09.SquareRootNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\ref\09.SquareRootNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\bin\Debug\net8.0\09.SquareRootNo.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\bin\Debug\net8.0\09.SquareRootNo.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\bin\Debug\net8.0\09.SquareRootNo.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\bin\Debug\net8.0\09.SquareRootNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\bin\Debug\net8.0\09.SquareRootNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\refint\09.SquareRootNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\09.SquareRootNo.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\09.SquareRootNo\obj\Debug\net8.0\ref\09.SquareRootNo.dll

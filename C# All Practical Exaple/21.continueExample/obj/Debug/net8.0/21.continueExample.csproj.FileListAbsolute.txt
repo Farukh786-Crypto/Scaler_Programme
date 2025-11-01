@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\bin\Debug\net8.0\21.continueExample.exe
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\bin\Debug\net8.0\21.continueExample.deps.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\bin\Debug\net8.0\21.continueExample.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\bin\Debug\net8.0\21.continueExample.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\bin\Debug\net8.0\21.continueExample.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\obj\Debug\net8.0\21.continueExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\obj\Debug\net8.0\21.continueExample.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\obj\Debug\net8.0\21.continueExample.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\obj\Debug\net8.0\21.continueExample.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\obj\Debug\net8.0\21.continueExample.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\obj\Debug\net8.0\21.continueExample.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\obj\Debug\net8.0\refint\21.continueExample.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\obj\Debug\net8.0\21.continueExample.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\obj\Debug\net8.0\21.continueExample.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\21.continueExample\obj\Debug\net8.0\ref\21.continueExample.dll

@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\bin\Debug\net8.0\04.ConcateTwoString.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\bin\Debug\net8.0\04.ConcateTwoString.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\bin\Debug\net8.0\04.ConcateTwoString.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\bin\Debug\net8.0\04.ConcateTwoString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\bin\Debug\net8.0\04.ConcateTwoString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\refint\04.ConcateTwoString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\ref\04.ConcateTwoString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\bin\Debug\net8.0\04.ConcateTwoString.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\bin\Debug\net8.0\04.ConcateTwoString.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\bin\Debug\net8.0\04.ConcateTwoString.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\bin\Debug\net8.0\04.ConcateTwoString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\bin\Debug\net8.0\04.ConcateTwoString.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\refint\04.ConcateTwoString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\04.ConcateTwoString.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\04.ConcateTwoString\obj\Debug\net8.0\ref\04.ConcateTwoString.dll

@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\bin\Debug\net8.0\15.2DArrayEx.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\bin\Debug\net8.0\15.2DArrayEx.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\bin\Debug\net8.0\15.2DArrayEx.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\bin\Debug\net8.0\15.2DArrayEx.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\bin\Debug\net8.0\15.2DArrayEx.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\obj\Debug\net8.0\15.2DArrayEx.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\obj\Debug\net8.0\15.2DArrayEx.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\obj\Debug\net8.0\15.2DArrayEx.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\obj\Debug\net8.0\15.2DArrayEx.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\obj\Debug\net8.0\15.2DArrayEx.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\obj\Debug\net8.0\15.2DArrayEx.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\obj\Debug\net8.0\refint\15.2DArrayEx.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\obj\Debug\net8.0\15.2DArrayEx.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\obj\Debug\net8.0\15.2DArrayEx.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\15.2DArrayEx\obj\Debug\net8.0\ref\15.2DArrayEx.dll

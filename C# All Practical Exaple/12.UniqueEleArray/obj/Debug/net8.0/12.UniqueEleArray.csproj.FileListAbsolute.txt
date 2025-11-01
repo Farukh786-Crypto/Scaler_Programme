@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\bin\Debug\net8.0\12.UniqueEleArray.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\bin\Debug\net8.0\12.UniqueEleArray.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\bin\Debug\net8.0\12.UniqueEleArray.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\bin\Debug\net8.0\12.UniqueEleArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\bin\Debug\net8.0\12.UniqueEleArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\obj\Debug\net8.0\12.UniqueEleArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\obj\Debug\net8.0\12.UniqueEleArray.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\obj\Debug\net8.0\12.UniqueEleArray.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\obj\Debug\net8.0\12.UniqueEleArray.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\obj\Debug\net8.0\12.UniqueEleArray.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\obj\Debug\net8.0\12.UniqueEleArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\obj\Debug\net8.0\refint\12.UniqueEleArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\obj\Debug\net8.0\12.UniqueEleArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\obj\Debug\net8.0\12.UniqueEleArray.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\12.UniqueEleArray\obj\Debug\net8.0\ref\12.UniqueEleArray.dll

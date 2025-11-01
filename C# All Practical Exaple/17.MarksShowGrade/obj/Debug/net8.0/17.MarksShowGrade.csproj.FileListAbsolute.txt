@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\bin\Debug\net8.0\17.MarksShowGrade.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\bin\Debug\net8.0\17.MarksShowGrade.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\bin\Debug\net8.0\17.MarksShowGrade.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\bin\Debug\net8.0\17.MarksShowGrade.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\bin\Debug\net8.0\17.MarksShowGrade.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\17.MarksShowGrade.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\17.MarksShowGrade.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\17.MarksShowGrade.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\17.MarksShowGrade.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\17.MarksShowGrade.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\17.MarksShowGrade.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\refint\17.MarksShowGrade.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\17.MarksShowGrade.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\17.MarksShowGrade.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\17.MarksShowGrade\obj\Debug\net8.0\ref\17.MarksShowGrade.dll

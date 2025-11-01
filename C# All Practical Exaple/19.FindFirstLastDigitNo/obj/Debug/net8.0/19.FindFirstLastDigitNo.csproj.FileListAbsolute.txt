@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\bin\Debug\net8.0\19.FindFirstLastDigitNo.exe
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\bin\Debug\net8.0\19.FindFirstLastDigitNo.deps.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\bin\Debug\net8.0\19.FindFirstLastDigitNo.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\bin\Debug\net8.0\19.FindFirstLastDigitNo.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\bin\Debug\net8.0\19.FindFirstLastDigitNo.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\obj\Debug\net8.0\19.FindFirstLastDigitNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\obj\Debug\net8.0\19.FindFirstLastDigitNo.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\obj\Debug\net8.0\19.FindFirstLastDigitNo.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\obj\Debug\net8.0\19.FindFirstLastDigitNo.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\obj\Debug\net8.0\19.FindFirstLastDigitNo.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\obj\Debug\net8.0\19.FindFirstLastDigitNo.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\obj\Debug\net8.0\refint\19.FindFirstLastDigitNo.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\obj\Debug\net8.0\19.FindFirstLastDigitNo.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\obj\Debug\net8.0\19.FindFirstLastDigitNo.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\19.FindFirstLastDigitNo\obj\Debug\net8.0\ref\19.FindFirstLastDigitNo.dll

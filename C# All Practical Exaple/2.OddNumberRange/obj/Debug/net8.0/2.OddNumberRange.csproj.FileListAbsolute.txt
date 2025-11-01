@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\bin\Debug\net8.0\2.OddNumberRange.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\bin\Debug\net8.0\2.OddNumberRange.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\bin\Debug\net8.0\2.OddNumberRange.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\bin\Debug\net8.0\2.OddNumberRange.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\bin\Debug\net8.0\2.OddNumberRange.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.OddNumberRange.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.OddNumberRange.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.OddNumberRange.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.OddNumberRange.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.OddNumberRange.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.OddNumberRange.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\refint\2.OddNumberRange.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.OddNumberRange.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\2.OddNumberRange.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\2.OddNumberRange\obj\Debug\net8.0\ref\2.OddNumberRange.dll

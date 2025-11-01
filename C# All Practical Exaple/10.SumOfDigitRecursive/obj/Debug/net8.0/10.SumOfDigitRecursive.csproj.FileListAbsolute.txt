@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\bin\Debug\net8.0\10.SumOfDigitRecursive.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\bin\Debug\net8.0\10.SumOfDigitRecursive.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\bin\Debug\net8.0\10.SumOfDigitRecursive.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\bin\Debug\net8.0\10.SumOfDigitRecursive.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\bin\Debug\net8.0\10.SumOfDigitRecursive.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\10.SumOfDigitRecursive.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\10.SumOfDigitRecursive.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\10.SumOfDigitRecursive.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\10.SumOfDigitRecursive.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\10.SumOfDigitRecursive.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\10.SumOfDigitRecursive.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\refint\10.SumOfDigitRecursive.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\10.SumOfDigitRecursive.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\10.SumOfDigitRecursive.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\ref\10.SumOfDigitRecursive.dll

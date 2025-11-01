@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\bin\Debug\net8.0\03.ClsConditionalLogicOperator.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\bin\Debug\net8.0\03.ClsConditionalLogicOperator.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\bin\Debug\net8.0\03.ClsConditionalLogicOperator.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\bin\Debug\net8.0\03.ClsConditionalLogicOperator.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\bin\Debug\net8.0\03.ClsConditionalLogicOperator.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\refint\03.ClsConditionalLogicOperator.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\ref\03.ClsConditionalLogicOperator.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\bin\Debug\net8.0\03.ClsConditionalLogicOperator.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\bin\Debug\net8.0\03.ClsConditionalLogicOperator.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\bin\Debug\net8.0\03.ClsConditionalLogicOperator.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\bin\Debug\net8.0\03.ClsConditionalLogicOperator.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\bin\Debug\net8.0\03.ClsConditionalLogicOperator.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\refint\03.ClsConditionalLogicOperator.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\03.ClsConditionalLogicOperator.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.ClsConditionalLogicOperator\obj\Debug\net8.0\ref\03.ClsConditionalLogicOperator.dll

@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\bin\Debug\net8.0\9.SumOfDigitNo.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\bin\Debug\net8.0\9.SumOfDigitNo.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\bin\Debug\net8.0\9.SumOfDigitNo.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\bin\Debug\net8.0\9.SumOfDigitNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\bin\Debug\net8.0\9.SumOfDigitNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\9.SumOfDigitNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\9.SumOfDigitNo.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\9.SumOfDigitNo.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\9.SumOfDigitNo.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\9.SumOfDigitNo.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\9.SumOfDigitNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\refint\9.SumOfDigitNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\9.SumOfDigitNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\9.SumOfDigitNo.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\9.SumOfDigitNo\obj\Debug\net8.0\ref\9.SumOfDigitNo.dll

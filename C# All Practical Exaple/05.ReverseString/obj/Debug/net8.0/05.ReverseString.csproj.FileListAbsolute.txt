@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\bin\Debug\net8.0\05.ReverseString.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\bin\Debug\net8.0\05.ReverseString.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\bin\Debug\net8.0\05.ReverseString.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\bin\Debug\net8.0\05.ReverseString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\bin\Debug\net8.0\05.ReverseString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\refint\05.ReverseString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\ref\05.ReverseString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\bin\Debug\net8.0\05.ReverseString.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\bin\Debug\net8.0\05.ReverseString.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\bin\Debug\net8.0\05.ReverseString.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\bin\Debug\net8.0\05.ReverseString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\bin\Debug\net8.0\05.ReverseString.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\refint\05.ReverseString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\05.ReverseString.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.ReverseString\obj\Debug\net8.0\ref\05.ReverseString.dll

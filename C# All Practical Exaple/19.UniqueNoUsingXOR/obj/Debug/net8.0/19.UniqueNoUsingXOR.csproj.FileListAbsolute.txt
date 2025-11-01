@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\bin\Debug\net8.0\19.UniqueNoUsingXOR.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\bin\Debug\net8.0\19.UniqueNoUsingXOR.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\bin\Debug\net8.0\19.UniqueNoUsingXOR.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\bin\Debug\net8.0\19.UniqueNoUsingXOR.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\bin\Debug\net8.0\19.UniqueNoUsingXOR.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\obj\Debug\net8.0\19.UniqueNoUsingXOR.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\obj\Debug\net8.0\19.UniqueNoUsingXOR.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\obj\Debug\net8.0\19.UniqueNoUsingXOR.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\obj\Debug\net8.0\19.UniqueNoUsingXOR.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\obj\Debug\net8.0\19.UniqueNoUsingXOR.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\obj\Debug\net8.0\19.UniqueNoUsingXOR.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\obj\Debug\net8.0\refint\19.UniqueNoUsingXOR.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\obj\Debug\net8.0\19.UniqueNoUsingXOR.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\obj\Debug\net8.0\19.UniqueNoUsingXOR.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\19.UniqueNoUsingXOR\obj\Debug\net8.0\ref\19.UniqueNoUsingXOR.dll

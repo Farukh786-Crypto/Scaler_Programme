@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\bin\Debug\net8.0\24.BinaryToDecimal.exe
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\bin\Debug\net8.0\24.BinaryToDecimal.deps.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\bin\Debug\net8.0\24.BinaryToDecimal.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\bin\Debug\net8.0\24.BinaryToDecimal.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\bin\Debug\net8.0\24.BinaryToDecimal.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\obj\Debug\net8.0\24.BinaryToDecimal.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\obj\Debug\net8.0\24.BinaryToDecimal.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\obj\Debug\net8.0\24.BinaryToDecimal.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\obj\Debug\net8.0\24.BinaryToDecimal.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\obj\Debug\net8.0\24.BinaryToDecimal.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\obj\Debug\net8.0\24.BinaryToDecimal.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\obj\Debug\net8.0\refint\24.BinaryToDecimal.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\obj\Debug\net8.0\24.BinaryToDecimal.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\obj\Debug\net8.0\24.BinaryToDecimal.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\24.BinaryToDecimal\obj\Debug\net8.0\ref\24.BinaryToDecimal.dll

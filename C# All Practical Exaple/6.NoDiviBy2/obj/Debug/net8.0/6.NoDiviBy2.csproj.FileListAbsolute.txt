@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\bin\Debug\net8.0\6.NoDiviBy2.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\bin\Debug\net8.0\6.NoDiviBy2.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\bin\Debug\net8.0\6.NoDiviBy2.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\bin\Debug\net8.0\6.NoDiviBy2.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\bin\Debug\net8.0\6.NoDiviBy2.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\obj\Debug\net8.0\6.NoDiviBy2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\obj\Debug\net8.0\6.NoDiviBy2.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\obj\Debug\net8.0\6.NoDiviBy2.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\obj\Debug\net8.0\6.NoDiviBy2.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\obj\Debug\net8.0\6.NoDiviBy2.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\obj\Debug\net8.0\6.NoDiviBy2.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\obj\Debug\net8.0\refint\6.NoDiviBy2.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\obj\Debug\net8.0\6.NoDiviBy2.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\obj\Debug\net8.0\6.NoDiviBy2.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\6.NoDiviBy2\obj\Debug\net8.0\ref\6.NoDiviBy2.dll

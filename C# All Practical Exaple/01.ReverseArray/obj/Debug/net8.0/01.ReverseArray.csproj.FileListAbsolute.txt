@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\bin\Debug\net8.0\01.ReverseArray.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\bin\Debug\net8.0\01.ReverseArray.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\bin\Debug\net8.0\01.ReverseArray.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\bin\Debug\net8.0\01.ReverseArray.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\bin\Debug\net8.0\01.ReverseArray.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\01.ReverseArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\01.ReverseArray.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\01.ReverseArray.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\01.ReverseArray.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\01.ReverseArray.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\01.ReverseArray.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\refint\01.ReverseArray.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\01.ReverseArray.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\01.ReverseArray.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ReverseArray\obj\Debug\net8.0\ref\01.ReverseArray.dll

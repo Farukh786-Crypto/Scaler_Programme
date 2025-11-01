@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\bin\Debug\net8.0\15.MultipleExponentEx.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\bin\Debug\net8.0\15.MultipleExponentEx.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\bin\Debug\net8.0\15.MultipleExponentEx.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\bin\Debug\net8.0\15.MultipleExponentEx.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\bin\Debug\net8.0\15.MultipleExponentEx.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\obj\Debug\net8.0\15.MultipleExponentEx.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\obj\Debug\net8.0\15.MultipleExponentEx.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\obj\Debug\net8.0\15.MultipleExponentEx.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\obj\Debug\net8.0\15.MultipleExponentEx.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\obj\Debug\net8.0\15.MultipleExponentEx.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\obj\Debug\net8.0\15.MultipleExponentEx.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\obj\Debug\net8.0\refint\15.MultipleExponentEx.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\obj\Debug\net8.0\15.MultipleExponentEx.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\obj\Debug\net8.0\15.MultipleExponentEx.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\15.MultipleExponentEx\obj\Debug\net8.0\ref\15.MultipleExponentEx.dll

@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\bin\Debug\net8.0\03.AddTwoDates.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\bin\Debug\net8.0\03.AddTwoDates.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\bin\Debug\net8.0\03.AddTwoDates.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\bin\Debug\net8.0\03.AddTwoDates.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\bin\Debug\net8.0\03.AddTwoDates.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\refint\03.AddTwoDates.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\ref\03.AddTwoDates.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\bin\Debug\net8.0\03.AddTwoDates.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\bin\Debug\net8.0\03.AddTwoDates.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\bin\Debug\net8.0\03.AddTwoDates.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\bin\Debug\net8.0\03.AddTwoDates.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\bin\Debug\net8.0\03.AddTwoDates.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\refint\03.AddTwoDates.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\03.AddTwoDates.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.AddTwoDates\obj\Debug\net8.0\ref\03.AddTwoDates.dll

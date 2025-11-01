@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\bin\Debug\net8.0\06.ArmstrongNo.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\bin\Debug\net8.0\06.ArmstrongNo.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\bin\Debug\net8.0\06.ArmstrongNo.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\bin\Debug\net8.0\06.ArmstrongNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\bin\Debug\net8.0\06.ArmstrongNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\refint\06.ArmstrongNo.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\ref\06.ArmstrongNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\bin\Debug\net8.0\06.ArmstrongNo.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\bin\Debug\net8.0\06.ArmstrongNo.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\bin\Debug\net8.0\06.ArmstrongNo.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\bin\Debug\net8.0\06.ArmstrongNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\bin\Debug\net8.0\06.ArmstrongNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\refint\06.ArmstrongNo.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\06.ArmstrongNo.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\06.ArmstrongNo\obj\Debug\net8.0\ref\06.ArmstrongNo.dll

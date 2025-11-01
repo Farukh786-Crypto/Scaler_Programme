@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\bin\Debug\net8.0\03.CalculateFrequencyOfWorld.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\bin\Debug\net8.0\03.CalculateFrequencyOfWorld.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\bin\Debug\net8.0\03.CalculateFrequencyOfWorld.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\bin\Debug\net8.0\03.CalculateFrequencyOfWorld.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\bin\Debug\net8.0\03.CalculateFrequencyOfWorld.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\refint\03.CalculateFrequencyOfWorld.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\ref\03.CalculateFrequencyOfWorld.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\bin\Debug\net8.0\03.CalculateFrequencyOfWorld.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\bin\Debug\net8.0\03.CalculateFrequencyOfWorld.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\bin\Debug\net8.0\03.CalculateFrequencyOfWorld.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\bin\Debug\net8.0\03.CalculateFrequencyOfWorld.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\bin\Debug\net8.0\03.CalculateFrequencyOfWorld.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\refint\03.CalculateFrequencyOfWorld.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\03.CalculateFrequencyOfWorld.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.CalculateFrequencyOfWorld\obj\Debug\net8.0\ref\03.CalculateFrequencyOfWorld.dll

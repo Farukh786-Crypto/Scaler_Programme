@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\bin\Debug\net8.0\11.SquareArray.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\bin\Debug\net8.0\11.SquareArray.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\bin\Debug\net8.0\11.SquareArray.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\bin\Debug\net8.0\11.SquareArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\bin\Debug\net8.0\11.SquareArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\obj\Debug\net8.0\11.SquareArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\obj\Debug\net8.0\11.SquareArray.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\obj\Debug\net8.0\11.SquareArray.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\obj\Debug\net8.0\11.SquareArray.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\obj\Debug\net8.0\11.SquareArray.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\obj\Debug\net8.0\11.SquareArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\obj\Debug\net8.0\refint\11.SquareArray.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\obj\Debug\net8.0\11.SquareArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\obj\Debug\net8.0\11.SquareArray.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\11.SquareArray\obj\Debug\net8.0\ref\11.SquareArray.dll

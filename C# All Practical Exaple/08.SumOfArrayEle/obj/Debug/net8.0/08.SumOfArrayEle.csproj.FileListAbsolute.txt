@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\obj\Debug\net8.0\08.SumOfArrayEle.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\obj\Debug\net8.0\08.SumOfArrayEle.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\obj\Debug\net8.0\08.SumOfArrayEle.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\obj\Debug\net8.0\08.SumOfArrayEle.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\obj\Debug\net8.0\08.SumOfArrayEle.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\bin\Debug\net8.0\08.SumOfArrayEle.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\bin\Debug\net8.0\08.SumOfArrayEle.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\bin\Debug\net8.0\08.SumOfArrayEle.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\bin\Debug\net8.0\08.SumOfArrayEle.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\bin\Debug\net8.0\08.SumOfArrayEle.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\obj\Debug\net8.0\08.SumOfArrayEle.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\obj\Debug\net8.0\refint\08.SumOfArrayEle.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\obj\Debug\net8.0\08.SumOfArrayEle.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\obj\Debug\net8.0\08.SumOfArrayEle.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\08.SumOfArrayEle\obj\Debug\net8.0\ref\08.SumOfArrayEle.dll

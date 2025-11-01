@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\bin\Debug\net8.0\01.ClsMaxRangeDatatype.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\bin\Debug\net8.0\01.ClsMaxRangeDatatype.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\bin\Debug\net8.0\01.ClsMaxRangeDatatype.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\bin\Debug\net8.0\01.ClsMaxRangeDatatype.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\bin\Debug\net8.0\01.ClsMaxRangeDatatype.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\refint\01.ClsMaxRangeDatatype.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\ref\01.ClsMaxRangeDatatype.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\bin\Debug\net8.0\01.ClsMaxRangeDatatype.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\bin\Debug\net8.0\01.ClsMaxRangeDatatype.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\bin\Debug\net8.0\01.ClsMaxRangeDatatype.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\bin\Debug\net8.0\01.ClsMaxRangeDatatype.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\bin\Debug\net8.0\01.ClsMaxRangeDatatype.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\refint\01.ClsMaxRangeDatatype.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\01.ClsMaxRangeDatatype.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\01.ClsMaxRangeDatatype\obj\Debug\net8.0\ref\01.ClsMaxRangeDatatype.dll

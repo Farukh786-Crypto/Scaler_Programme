@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\bin\Debug\net8.0\05.BasicArray.exe
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\bin\Debug\net8.0\05.BasicArray.deps.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\bin\Debug\net8.0\05.BasicArray.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\bin\Debug\net8.0\05.BasicArray.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\bin\Debug\net8.0\05.BasicArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\obj\Debug\net8.0\05.BasicArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\obj\Debug\net8.0\05.BasicArray.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\obj\Debug\net8.0\05.BasicArray.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\obj\Debug\net8.0\05.BasicArray.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\obj\Debug\net8.0\05.BasicArray.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\obj\Debug\net8.0\05.BasicArray.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\obj\Debug\net8.0\refint\05.BasicArray.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\obj\Debug\net8.0\05.BasicArray.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\obj\Debug\net8.0\05.BasicArray.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\05.BasicArray\obj\Debug\net8.0\ref\05.BasicArray.dll

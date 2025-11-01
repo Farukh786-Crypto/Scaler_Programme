@@ -1,0 +1,44 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\refint\02.ConstantAndVowelsString.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\ref\02.ConstantAndVowelsString.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\refint\02.ConstantAndVowelsString.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\ref\02.ConstantAndVowelsString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\bin\Debug\net8.0\02.ConstantAndVowelsString.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\refint\02.ConstantAndVowelsString.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\02.ConstantAndVowelsString.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\02.ConstantAndVowelsString\obj\Debug\net8.0\ref\02.ConstantAndVowelsString.dll

@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\bin\Debug\net8.0\01.LinqFilter.exe
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\bin\Debug\net8.0\01.LinqFilter.deps.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\bin\Debug\net8.0\01.LinqFilter.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\bin\Debug\net8.0\01.LinqFilter.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\bin\Debug\net8.0\01.LinqFilter.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\obj\Debug\net8.0\01.LinqFilter.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\obj\Debug\net8.0\01.LinqFilter.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\obj\Debug\net8.0\01.LinqFilter.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\obj\Debug\net8.0\01.LinqFilter.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\obj\Debug\net8.0\01.LinqFilter.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\obj\Debug\net8.0\01.LinqFilter.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\obj\Debug\net8.0\refint\01.LinqFilter.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\obj\Debug\net8.0\01.LinqFilter.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\obj\Debug\net8.0\01.LinqFilter.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\01.LinqFilter\obj\Debug\net8.0\ref\01.LinqFilter.dll

@@ -1,0 +1,29 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\bin\Debug\net8.0\05.PerfectNumber.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\bin\Debug\net8.0\05.PerfectNumber.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\bin\Debug\net8.0\05.PerfectNumber.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\bin\Debug\net8.0\05.PerfectNumber.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\bin\Debug\net8.0\05.PerfectNumber.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\refint\05.PerfectNumber.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\ref\05.PerfectNumber.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\bin\Debug\net8.0\05.PerfectNumber.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\bin\Debug\net8.0\05.PerfectNumber.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\bin\Debug\net8.0\05.PerfectNumber.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\bin\Debug\net8.0\05.PerfectNumber.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\bin\Debug\net8.0\05.PerfectNumber.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\refint\05.PerfectNumber.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\05.PerfectNumber.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\05.PerfectNumber\obj\Debug\net8.0\ref\05.PerfectNumber.dll

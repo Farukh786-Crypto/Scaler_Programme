@@ -1,0 +1,59 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\refint\03.PrimeNumber.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\ref\03.PrimeNumber.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.exe
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.deps.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\refint\03.PrimeNumber.dll
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.pdb
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\C-Practical-Example\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\ref\03.PrimeNumber.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.exe
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.deps.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.sourcelink.json
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\refint\03.PrimeNumber.dll
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.pdb
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\ref\03.PrimeNumber.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\bin\Debug\net8.0\03.PrimeNumber.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\refint\03.PrimeNumber.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\03.PrimeNumber.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\03.PrimeNumber\obj\Debug\net8.0\ref\03.PrimeNumber.dll

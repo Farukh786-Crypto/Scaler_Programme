@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\bin\Debug\net8.0\2.01.SumOfDigitRecursive.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\bin\Debug\net8.0\2.01.SumOfDigitRecursive.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\bin\Debug\net8.0\2.01.SumOfDigitRecursive.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\bin\Debug\net8.0\2.01.SumOfDigitRecursive.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\bin\Debug\net8.0\2.01.SumOfDigitRecursive.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\2.01.SumOfDigitRecursive.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\2.01.SumOfDigitRecursive.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\2.01.SumOfDigitRecursive.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\2.01.SumOfDigitRecursive.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\2.01.SumOfDigitRecursive.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\refint\2.01.SumOfDigitRecursive.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\2.01.SumOfDigitRecursive.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\2.01.SumOfDigitRecursive.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\10.SumOfDigitRecursive\obj\Debug\net8.0\ref\2.01.SumOfDigitRecursive.dll

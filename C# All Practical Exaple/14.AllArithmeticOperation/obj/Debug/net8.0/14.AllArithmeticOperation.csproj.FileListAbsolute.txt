@@ -1,0 +1,15 @@
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\bin\Debug\net8.0\14.AllArithmeticOperation.exe
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\bin\Debug\net8.0\14.AllArithmeticOperation.deps.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\bin\Debug\net8.0\14.AllArithmeticOperation.runtimeconfig.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\bin\Debug\net8.0\14.AllArithmeticOperation.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\bin\Debug\net8.0\14.AllArithmeticOperation.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\obj\Debug\net8.0\14.AllArithmeticOperation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\obj\Debug\net8.0\14.AllArithmeticOperation.AssemblyInfoInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\obj\Debug\net8.0\14.AllArithmeticOperation.AssemblyInfo.cs
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\obj\Debug\net8.0\14.AllArithmeticOperation.csproj.CoreCompileInputs.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\obj\Debug\net8.0\14.AllArithmeticOperation.sourcelink.json
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\obj\Debug\net8.0\14.AllArithmeticOperation.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\obj\Debug\net8.0\refint\14.AllArithmeticOperation.dll
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\obj\Debug\net8.0\14.AllArithmeticOperation.pdb
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\obj\Debug\net8.0\14.AllArithmeticOperation.genruntimeconfig.cache
+D:\Development\CURRENT\c# Exercise\C-Practical-Example\C# All Practical Exaple\14.AllArithmeticOperation\obj\Debug\net8.0\ref\14.AllArithmeticOperation.dll

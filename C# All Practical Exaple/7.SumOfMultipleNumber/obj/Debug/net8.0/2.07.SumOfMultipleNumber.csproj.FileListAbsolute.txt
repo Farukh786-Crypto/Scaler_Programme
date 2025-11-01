@@ -1,0 +1,14 @@
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\bin\Debug\net8.0\2.07.SumOfMultipleNumber.exe
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\bin\Debug\net8.0\2.07.SumOfMultipleNumber.deps.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\bin\Debug\net8.0\2.07.SumOfMultipleNumber.runtimeconfig.json
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\bin\Debug\net8.0\2.07.SumOfMultipleNumber.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\bin\Debug\net8.0\2.07.SumOfMultipleNumber.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\obj\Debug\net8.0\2.07.SumOfMultipleNumber.GeneratedMSBuildEditorConfig.editorconfig
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\obj\Debug\net8.0\2.07.SumOfMultipleNumber.AssemblyInfoInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\obj\Debug\net8.0\2.07.SumOfMultipleNumber.AssemblyInfo.cs
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\obj\Debug\net8.0\2.07.SumOfMultipleNumber.csproj.CoreCompileInputs.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\obj\Debug\net8.0\2.07.SumOfMultipleNumber.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\obj\Debug\net8.0\refint\2.07.SumOfMultipleNumber.dll
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\obj\Debug\net8.0\2.07.SumOfMultipleNumber.pdb
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\obj\Debug\net8.0\2.07.SumOfMultipleNumber.genruntimeconfig.cache
+D:\Development(imp)\CURRENT\IMPIMP\c# Exercise (current)\CSharp-Practical-Example(imp)\C# All Practical Exaple\7.SumOfMultipleNumber\obj\Debug\net8.0\ref\2.07.SumOfMultipleNumber.dll
